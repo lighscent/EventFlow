@@ -1,6 +1,6 @@
 require('dotenv').config();
 const express = require('express');
-const bodyParser = require('body-parser');
+const { jsonParser } = require('./utils/json-body');
 
 const DatabaseManager = require('./db/database');
 const WebhookHandler = require('./utils/webhook/index');
@@ -15,7 +15,7 @@ const db = new DatabaseManager();
 const discordBot = createDiscordBot(db, port, app);
 const webhookHandler = new WebhookHandler(db, discordBot.client, settings);
 
-app.use(bodyParser.json());
+app.use(jsonParser);
 
 const handleWebhook = platform => async (req, res) => {
     const { uuid } = req.params;
