@@ -1,7 +1,7 @@
 {
   "name": "EventFlow",
   "description": "A lightweight, simple Discord bot to receive GitHub and Forgejo repository events via webhooks and post them in your Discord channels.",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "author": "xl1te <github.com/lighscent>",
   "main": "main.js",
   "scripts": {
@@ -10,14 +10,13 @@
   },
   "license": "MIT",
   "dependencies": {
-    "better-sqlite3": "^13.0.3",
-    "discord.js": "^14.27.0",
-    "dotenv": "^18.0.9",
+    "better-sqlite3": "^13.2.0",
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "jsonc-parser": "^3.3.1",
     "logxpert": "^2.2.1",
     "node-cron": "^4.6.0",
-    "sqlite3": "^6.0.1",
     "uuid": "^14.0.3"
   }
 }
